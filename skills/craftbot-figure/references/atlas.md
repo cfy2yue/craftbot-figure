@@ -20,6 +20,8 @@
 
 ## 组学与多尺度数据
 
+- [FuseMap，Nature Methods，论文入口](https://www.nature.com/articles/s41592-026-03322-4)　总览上方并排放组织切面，每个切面都带一处局部，下方收束到可辨认的全脑，再展开到具体问题。画面缩小后仍有完整轮廓，放大后有局部证据。适合多来源到共同参照系的故事。迁移时先确认各路确实汇入同一个对象，区分模型结构、数据映射和版面引线，别用装饰性的密线充当实测连接。
+
 - [AlphaGenome，Nature，图 1a](https://www.nature.com/articles/s41586-025-10014-0/figures/1)　多条输出共享基因组横轴，接触图也对齐同一范围。适合让读者沿一个位置上下扫读。保留不同轨道的分辨率信息，不给无共同坐标的模态强行对齐。
 - [Prov-GigaPath，Nature，图 1a–c](https://www.nature.com/articles/s41586-024-07441-w/figures/1)　完整切片、局部图块与向量逐级对应，下面分别展开两个编码层次。可让局部放大取代多余边框。放大范围与上游区域相符吗？
 - [STitch3D，Nature Machine Intelligence，图 1a–c](https://www.nature.com/articles/s42256-023-00734-1/figures/1)　切片颜色在配准前后可追踪。借用切片的身份线索，减少嵌套边框。读者能区分测量切片与重建坐标吗？
