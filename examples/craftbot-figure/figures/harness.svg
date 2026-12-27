@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 500" width="180mm" height="62.5mm" font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round" role="img"><title >Synthetic retrieval episode with a held-out answer key</title><defs /><rect x="0" y="0" width="1440" height="500" rx="0" fill="#ffffff"/><g id="interaction"><text x="25" y="39" font-size="28" fill="#142E40" font-weight="700" text-anchor="start">a</text><text x="58" y="39" font-size="24" fill="#142E40" font-weight="700" text-anchor="start">Search trace in a synthetic archive</text>
+<text x="26" y="158" font-size="22" fill="#142E40" font-weight="700" text-anchor="start">Agent</text>
+<text x="26" y="350" font-size="22" fill="#142E40" font-weight="700" text-anchor="start">Tool</text>
+<text x="205" y="93" font-size="21" fill="#142E40" font-weight="400" text-anchor="middle">Find one record</text>
+<text x="205" y="119" font-size="21" fill="#142E40" font-weight="400" text-anchor="middle">with both marks</text>
+<g id="target" transform="translate(205 163)"><circle cx="-30.24" cy="0" r="24" fill="#076D73"/><polygon points="30.72,-27.6 3.12,24 58.32,24" fill="#AF4219"/></g>
+<g id="archive" transform="translate(205 342)"><path d="M-66 56 V-45 Q-66 -49 -62 -49 H-36 L-27 -38 H53 V56 Z" stroke="#365367" stroke-width="2.1" fill="#AFCAD5"/>
+<path d="M-53 41 L-51 -61 L29 -67 L49 -49 L52 41 Z" stroke="#6E8B9B" stroke-width="1.9" fill="#EEF4F6"/>
+<path d="M29 -67 L31 -48 L49 -49 Z" stroke="#6E8B9B" stroke-width="1.9" fill="#C6D8DF"/>
+<path d="M-44 34 L-39 -52 L40 -48 L58 -28 L54 34 Z" stroke="#6E8B9B" stroke-width="1.9" fill="white"/>
+<path d="M40 -48 L39 -29 L58 -28 Z" stroke="#6E8B9B" stroke-width="1.9" fill="#C6D8DF"/>
+<path d="M-66 56 L-56 -16 H18 L28 -27 H68 L57 56 Z" stroke="#365367" stroke-width="2.1" fill="#DCEAF0"/>
+<path d="M-65 55 L-55 -15 H-50 L-60 55 Z" stroke="none" stroke-width="0" fill="#ADC7D1"/>
+<rect x="-22" y="4" width="48" height="19" rx="2" fill="white" stroke="#6E8B9B" stroke-width="1.8"/>
+<path d="M-12 13 H16" stroke="#6E8B9B" stroke-width="2" fill="none"/></g>
+<text x="205" y="462" font-size="20" fill="#365367" font-weight="400" text-anchor="middle">Archive</text>
+<path d="M282 155 H310 Q335 155 335 180" stroke="#142E40" stroke-width="2.5" fill="none"/>
+<text x="335" y="234" font-size="20" fill="#142E40" font-weight="400" text-anchor="middle">Read</text>
+<text x="668" y="234" font-size="20" fill="#076D73" font-weight="400" text-anchor="middle">Return</text>
+<g id="batch-1"><path d="M335 180 V210 M335 244 V319 Q335 342 358 342" stroke="#142E40" stroke-width="2.5" fill="none"/>
+<path d="M358 342 L380 342" stroke="#142E40" stroke-width="2.5" fill="none"/><polygon points="385,342 373,347 373,337" fill="#142E40"/>
+<g id="file-D04" transform="translate(450 342)"><path d="M-59 -73 H34 L59 -48 V73 H-59 Z" stroke="#6E8B9B" stroke-width="2.4" fill="white"/>
+<path d="M34 -73 V-48 H59 Z" stroke="#6E8B9B" stroke-width="2" fill="#C6D8DF"/>
+<g id="marks-D04" transform="translate(0 -12)"><circle cx="0" cy="0" r="21" fill="#076D73"/></g>
+<rect x="-58" y="33" width="116" height="39" rx="0" fill="#EEF4F6"/>
+<path d="M-59 33 H59" stroke="#6E8B9B" stroke-width="1.8" fill="none"/>
+<text x="0" y="61" font-size="24" fill="#142E40" font-weight="700" text-anchor="middle">D04</text></g>
+<g id="file-D09" transform="translate(583 342)"><path d="M-59 -73 H34 L59 -48 V73 H-59 Z" stroke="#6E8B9B" stroke-width="2.4" fill="white"/>
+<path d="M34 -73 V-48 H59 Z" stroke="#6E8B9B" stroke-width="2" fill="#C6D8DF"/>
+<g id="marks-D09" transform="translate(0 -12)"><polygon points="0,-24.15 -24.15,21 24.15,21" fill="#AF4219"/></g>
+<rect x="-58" y="33" width="116" height="39" rx="0" fill="#EEF4F6"/>
+<path d="M-59 33 H59" stroke="#6E8B9B" stroke-width="1.8" fill="none"/>
+<text x="0" y="61" font-size="24" fill="#142E40" font-weight="700" text-anchor="middle">D09</text></g>
+<path d="M649 342 H649 Q668 342 668 323" stroke="#076D73" stroke-width="2.8" fill="none"/>
+<path d="M668 323 V244" stroke="#076D73" stroke-width="2.8" fill="none"/><path d="M668 210 L668 167" stroke="#076D73" stroke-width="2.8" fill="none"/><polygon points="668,162 673,174 663,174" fill="#076D73"/>
+<circle cx="668" cy="155" r="5" fill="#076D73"/>
+<text x="668" y="130" font-size="21" fill="#142E40" font-weight="700" text-anchor="middle">No match</text></g>
+<text x="748" y="234" font-size="20" fill="#142E40" font-weight="400" text-anchor="middle">Next</text>
+<g id="batch-2"><path d="M748 180 V210 M748 244 V319 Q748 342 771 342" stroke="#142E40" stroke-width="2.5" fill="none"/>
+<path d="M771 342 L803 342" stroke="#142E40" stroke-width="2.5" fill="none"/><polygon points="808,342 796,347 796,337" fill="#142E40"/>
+<g id="file-D17" transform="translate(873 342)"><path d="M-59 -73 H34 L59 -48 V73 H-59 Z" stroke="#076D73" stroke-width="2.4" fill="white"/>
+<path d="M34 -73 V-48 H59 Z" stroke="#076D73" stroke-width="2" fill="#C0E1DF"/>
+<g id="marks-D17" transform="translate(0 -12)"><circle cx="-26.46" cy="0" r="21" fill="#076D73"/><polygon points="26.88,-24.15 2.73,21 51.03,21" fill="#AF4219"/></g>
+<rect x="-58" y="33" width="116" height="39" rx="0" fill="#D8EEEB"/>
+<path d="M-59 33 H59" stroke="#076D73" stroke-width="1.8" fill="none"/>
+<text x="0" y="61" font-size="24" fill="#142E40" font-weight="700" text-anchor="middle">D17</text></g>
+<path d="M939 342 H976 Q995 342 995 323" stroke="#076D73" stroke-width="2.8" fill="none"/>
+<path d="M995 323 L995 167" stroke="#076D73" stroke-width="2.8" fill="none"/><polygon points="995,162 1000,174 990,174" fill="#076D73"/>
+<circle cx="995" cy="155" r="5" fill="#076D73"/>
+<text x="995" y="130" font-size="21" fill="#142E40" font-weight="700" text-anchor="middle">Both marks</text></g>
+<path d="M673 155 H723 Q748 155 748 180" stroke="#142E40" stroke-width="2.5" fill="none"/>
+<path d="M391 424 V432 H642 V424" stroke="#6E8B9B" stroke-width="1.8" fill="none"/>
+<text x="516" y="462" font-size="20" fill="#365367" font-weight="400" text-anchor="middle">First batch</text>
+<text x="873" y="462" font-size="20" fill="#365367" font-weight="400" text-anchor="middle">Next batch</text></g>
+<g id="private-evaluation"><text x="1091" y="39" font-size="28" fill="#142E40" font-weight="700" text-anchor="start">b</text><text x="1124" y="39" font-size="24" fill="#142E40" font-weight="700" text-anchor="start">Independent scoring</text>
+<path d="M1073 20 V135 M1073 175 V480" stroke="#6E8B9B" stroke-width="2" fill="none" stroke-dasharray="6 7"/>
+<path d="M1000 155 L1132 155" stroke="#142E40" stroke-width="2.5" fill="none"/><polygon points="1137,155 1125,160 1125,150" fill="#142E40"/>
+<text x="1188" y="119" font-size="20" fill="#365367" font-weight="400" text-anchor="middle">Submitted ID</text>
+<text x="1188" y="166" font-size="36" fill="#142E40" font-weight="700" text-anchor="middle">D17</text>
+<path d="M1188 184 V298 Q1188 318 1208 318 H1255" stroke="#142E40" stroke-width="2.5" fill="none"/>
+<text x="1322" y="211" font-size="20" fill="#365367" font-weight="400" text-anchor="middle">Held-out ID</text>
+<text x="1322" y="254" font-size="36" fill="#142E40" font-weight="700" text-anchor="middle">D17</text>
+<path d="M1322 272 V298 Q1322 318 1302 318 H1255" stroke="#142E40" stroke-width="2.5" fill="none"/>
+<circle cx="1255" cy="318" r="5" fill="#142E40"/>
+<path d="M1255 318 L1255 355" stroke="#142E40" stroke-width="2.5" fill="none"/><polygon points="1255,360 1250,348 1260,348" fill="#142E40"/>
+<text x="1255" y="396" font-size="28" fill="#076D73" font-weight="700" text-anchor="middle">Exact match</text>
+<text x="1255" y="462" font-size="20" fill="#365367" font-weight="400" text-anchor="middle">Scorer reads key after submission</text></g></svg>

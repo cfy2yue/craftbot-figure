@@ -1,0 +1,125 @@
+{
+  "requested_model": "Image 2.6",
+  "actual_tool": "image_gen",
+  "reported_model": null,
+  "final": "figure.png",
+  "required_assets": [
+    "tissue.png",
+    "cell.png",
+    "profile.png",
+    "block-context.png",
+    "block-profile.png"
+  ],
+  "steps": [
+    {
+      "stage": "element",
+      "image": "tissue.png",
+      "inputs": [],
+      "prompt": "tissue.txt",
+      "image_sha256": "0c257b390f995d3b9ccb19c83f87622cfc85b8115055dee5eb0c1cb913398c6f",
+      "prompt_sha256": "a3aa1c548fa9feee42806ae3be7b024f8cc8c38bb5820f79aa9c5e03f9b0f7f9",
+      "size_px": [
+        1402,
+        1122
+      ]
+    },
+    {
+      "stage": "element",
+      "image": "cell.png",
+      "inputs": [
+        "tissue.png"
+      ],
+      "prompt": "cell.txt",
+      "image_sha256": "1119b07dadfbdedad175d0fb5071d4ec58917b46ef8cd4a8c6f22e121cb3b58c",
+      "prompt_sha256": "a2fbb754ab8bbe238adcd370a24b7d18377d52de76026d457cbabd04b94c0f96",
+      "size_px": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "stage": "element",
+      "image": "profile.png",
+      "inputs": [],
+      "prompt": "profile.txt",
+      "image_sha256": "c3188d84107847247ececf56c4508dedcd407c2dfa14c946f4a78f9deeb6802f",
+      "prompt_sha256": "851596fbef9455a5d3df99d674218a8fd1adaf0ffdb4eacfa4925b6fd969fb71",
+      "size_px": [
+        2172,
+        724
+      ]
+    },
+    {
+      "stage": "block",
+      "image": "block-context-v1.png",
+      "inputs": [
+        "tissue.png",
+        "cell.png"
+      ],
+      "prompt": "block-context-v1.txt",
+      "image_sha256": "da72b2cbcf70989402020afead7cb13583941f0e1b9c17f024b2dd4c3fc08741",
+      "prompt_sha256": "d44a09602863e65e704d480ac3c6d77f643f7ea0db30bc7ee9d28538bc0da56d",
+      "size_px": [
+        1706,
+        922
+      ]
+    },
+    {
+      "stage": "block",
+      "image": "block-context.png",
+      "inputs": [
+        "block-context-v1.png"
+      ],
+      "prompt": "block-context.txt",
+      "image_sha256": "be93774b78effbaa2f4c902a678ef31c49f141ccfdd0fd4e4f727642959bc84f",
+      "prompt_sha256": "5d3ddb1325f90b6f382953aa118c02b5622f639c3d562b3c830652c9d3798716",
+      "size_px": [
+        1706,
+        922
+      ]
+    },
+    {
+      "stage": "block",
+      "image": "block-profile.png",
+      "inputs": [
+        "profile.png"
+      ],
+      "prompt": "block-profile.txt",
+      "image_sha256": "89144004e58007182c466cec8534f6b982a287787454bc8db3c4d2aa871118b9",
+      "prompt_sha256": "55cc496ad5c73b5f7404f37bb53e7b1fed01f0295a9e4a73c7de40b763deab44",
+      "size_px": [
+        1402,
+        1122
+      ]
+    },
+    {
+      "stage": "figure",
+      "image": "figure-v1.png",
+      "inputs": [
+        "block-context.png",
+        "block-profile.png"
+      ],
+      "prompt": "figure-v1.txt",
+      "image_sha256": "12d9c93f1200f0fdae08a1108c05786afd1dae4a18e2662fbb4b6194519d8001",
+      "prompt_sha256": "0867c60390cfa88ed3f48f5b06c4d3dfd6ea48b3f3049f70e7dc063db65b3541",
+      "size_px": [
+        1921,
+        819
+      ]
+    },
+    {
+      "stage": "figure",
+      "image": "figure.png",
+      "inputs": [
+        "figure-v1.png"
+      ],
+      "prompt": "figure.txt",
+      "image_sha256": "58c324f71f071345f175811ef8922323b501521d86d6ee28add6c7f2e15c2fe5",
+      "prompt_sha256": "2056525fee580e9ada5e334518f8ed3443eca16930787731ae7100569c1812ac",
+      "size_px": [
+        1921,
+        819
+      ]
+    }
+  ]
+}

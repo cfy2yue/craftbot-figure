@@ -1,0 +1,9 @@
+Image 1 = block-context-v1.png
+
+Make a precise local correction to Image 1, an otherwise finished scientific figure. Preserve the entire wide canvas and existing composition, the three exact labels in their original positions ("Tissue section", "Target cell", "Local neighborhood"), typography, all three white lumens on the left, linework, color and watercolor shading. Keep the two circular borders and their two dashed connectors intact. Correct only two details of the selected cell in the diagram:
+
+1. The same selected cell is too large in both views. Reduce the diameter of the one orange cell by about 30 percent in EACH view, including its single red nucleus, so its size matches each neighboring blue cell. Extend the touching blue cells to fill the released space. Every cell shares its boundary with its neighbors. Maintain the same tilted, irregular polygon shape, warm pale apricot cytoplasm and oblique oxide-red oval nucleus. Keep the tiny selected cell exactly in the middle of the small selection ring on the left, and its magnified view centered in the circle on the right.
+
+2. Remove the tiny arrowhead on the vertical leader from "Target cell". It must be just one fine, plain gray vertical stroke with a flat end, running straight down to touch the top membrane of the orange cell. No tip, triangle, arrow, dot or ornament at either end.
+
+Retain the original pure white background, wide proportions, all margins and full uncropped illustrations, and do not add any new elements.

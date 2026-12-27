@@ -1,0 +1,4 @@
+interface:
+  display_name: "Craftbot Figure"
+  short_description: "用 Image 2.6 分层生成科研图，对照优秀原图，盲读并返修"
+  default_prompt: "请用 $craftbot-figure 制作本项目的 Figure 1。先查优秀原图，默认用 Image 2.6 逐级生成组件、模块和整图，实际传图并逐层检查。完成盲读和定尺返修后，再按需对照成图复刻可编辑版。"
